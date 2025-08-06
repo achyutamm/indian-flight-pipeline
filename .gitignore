@@ -1,0 +1,13 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment
+.env
+
+# Docker
+.env.*
+
+# Data (if large)
+data/
